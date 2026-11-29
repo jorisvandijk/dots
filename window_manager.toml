@@ -3,25 +3,25 @@ frame = "visible"
 allow_hide_minimize = false
 
 [floating_windows.password_prompts]
-app = "com.apple.SecurityAgent"
+app = "password_prompts"
 
 [floating_windows.open_and_save_dialogs]
-app = "com.apple.appkit.xpc.openAndSavePanelService"
+app = "open_and_save_dialogs"
 
 [floating_windows.system_alerts]
-app = "com.apple.coreservices.uiagent"
+app = "system_alerts"
 
 [floating_windows.archive_utility]
-app = "com.apple.archiveutility"
+app = "archive_utility"
 
 [floating_windows.gimp_dialogs]
-app = "org.gimp.gimp"
+app = "gimp"
 title = "^(Open|Export|Import|Save|Overwrite)"
 
 [floating_windows.finder_progress]
-app = "com.apple.finder"
+app = "finder"
 title = "^(Copy|Move|Delete|Compress)$"
 
 [floating_windows.markedit_settings]
-app = "app.cyan.markedit"
+app = "markedit"
 title = "^(Editor|Assistant|General|Window|Extensions)$"

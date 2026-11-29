@@ -5,9 +5,10 @@ name: attribution
 # included, because it takes seconds. This file is the only path it skips, since it has to
 # spell out the words it looks for. The pull request text is read from the API, not the event,
 # and checked again for up to two minutes, so a footer removed right after opening does not fail.
-# ALLOWED names the few vendor keys and bundle IDs that hold one of the words but are real
-# settings, not attribution. A changed line is checked with those exact strings taken out, so
-# the same line with the word anywhere else still fails. Nothing else uses the list.
+# ALLOWED names the few vendor keys, bundle IDs and app names that hold one of the words but are
+# real settings, not attribution, such as the desktop app's name as a shortcut's value. A changed
+# line is checked with those exact strings taken out, so the same line with the word anywhere
+# else still fails. Nothing else uses the list.
 on:
   pull_request:
     types: [opened, edited, reopened, synchronize]
@@ -28,7 +29,7 @@ jobs:
     timeout-minutes: 5
     env:
       WORDS: "claude|anthropic"
-      ALLOWED: 'claudeCode\.hideOnboarding|com\.anthropic\.claudefordesktop'
+      ALLOWED: 'claudeCode\.hideOnboarding|com\.anthropic\.claudefordesktop|= "claude"$'
       GENERATED: "generated with"
       AUTHOR: "Joris van Dijk <joris@jorisvandijk.com>"
       SELF: ".github/workflows/attribution.yml"
