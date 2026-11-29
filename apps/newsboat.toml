@@ -9,7 +9,7 @@ open = "l"
 close = "h"
 
 [browser]
-app = "net.librewolf.librewolf"
+app = "librewolf"
 
 [reload]
 on_startup = true
