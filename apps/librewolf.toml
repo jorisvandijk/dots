@@ -14,10 +14,10 @@ fingerprinting = "protect"
 clear_on_quit = false
 
 [extensions]
-istilldontcareaboutcookies = "idcac-pub@guus.ninja"
+ublock-origin = "uBlock0@raymondhill.net"
 noscript = "{73a6fe31-595d-460b-a920-fcc0f8843232}"
 sponsorblock = "sponsorBlocker@ajay.app"
-ublock-origin = "uBlock0@raymondhill.net"
+istilldontcareaboutcookies = "idcac-pub@guus.ninja"
 
 [tabs]
 vertical = true
