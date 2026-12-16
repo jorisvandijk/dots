@@ -9,7 +9,7 @@ open = "l"
 close = "h"
 
 [browser]
-app = "net.librewolf.librewolf"
+app = "app.zen-browser.zen"
 
 [reload]
 on_startup = true
