@@ -2,7 +2,7 @@
 mode = "system"
 
 [window]
-close_with_last_tab = true
+close_with_last_tab = false
 quit_shortcut = "quit"
 
 [startup]
