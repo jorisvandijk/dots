@@ -87,7 +87,7 @@ enabled = false
 delay_seconds = 0
 
 [default_apps]
-browser = "net.librewolf.librewolf"
+browser = "app.zen-browser.zen"
 video = "io.mpv"
 
 [sudo]
