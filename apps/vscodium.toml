@@ -9,7 +9,7 @@ ligatures = true
 [editor]
 auto_save = "after_delay"
 wrap_lines = "at_words"
-format_on_save = ["html", "css", "javascript"]
+format_on_save = ["html", "css", "javascript", "php"]
 
 [updates]
 auto_check = false
@@ -28,6 +28,7 @@ expand_abbreviations_on_tab = true
 [extensions]
 ids = [
   "anthropic.claude-code",
+  "bmewburn.vscode-intelephense-client",
   "dracula-theme.theme-dracula",
   "ecmel.vscode-html-css",
   "github.vscode-pull-request-github",
