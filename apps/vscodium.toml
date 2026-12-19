@@ -8,6 +8,8 @@ ligatures = true
 
 [editor]
 auto_save = "after_delay"
+wrap_lines = "at_words"
+format_on_save = ["html", "css", "javascript"]
 
 [updates]
 auto_check = false
@@ -20,6 +22,9 @@ send_crash_reports = false
 [assistant]
 hide_onboarding = true
 
+[html]
+expand_abbreviations_on_tab = true
+
 [extensions]
 ids = [
   "anthropic.claude-code",
@@ -28,5 +33,4 @@ ids = [
   "github.vscode-pull-request-github",
   "streetsidesoftware.code-spell-checker",
   "tamasfe.even-better-toml",
-  "hugoblox.hugo",
 ]
