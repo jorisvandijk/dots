@@ -1,6 +1,7 @@
 [windows]
 frame = "visible"
 allow_hide_minimize = false
+full_screen = true
 
 [floating_windows.password_prompts]
 app = "com.apple.SecurityAgent"
